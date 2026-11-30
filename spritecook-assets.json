@@ -148,10 +148,19 @@
     },
     {
       "asset_id": "4b1263c7-a14d-4fb3-ab34-9761de12294c",
-      "sha12": "e02e31f0d136",
-      "label": "Seraya fire attack, side profile, 12 frames of 352x640",
-      "file": "assets/sprites/hero/fire/attack_sheet.png",
+      "label": "Seraya fire attack, side profile, 12 frames of 352x640 (superseded, flame circled around her)",
       "source_asset_id": "39e7e600-45dc-482b-9dba-05fc77a9155b"
+    },
+    {
+      "asset_id": "cfedaa6b-a0e3-4b41-aa90-82e4c269c564",
+      "label": "Seraya fire side profile on wide 704x560 canvas (source for forward attacks)"
+    },
+    {
+      "asset_id": "437a1a51-4d3a-43cf-9f7a-7568e3d49be3",
+      "sha12": "f132152d3c8c",
+      "label": "Seraya fire melee attack, forward strike, side profile, 12 frames of 640x512",
+      "file": "assets/sprites/hero/fire/attack_sheet.png",
+      "source_asset_id": "cfedaa6b-a0e3-4b41-aa90-82e4c269c564"
     }
   ]
 }

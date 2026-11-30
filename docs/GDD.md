@@ -99,6 +99,22 @@ Rituals Stück für Stück umdreht.
 **Licht** ist keine neunte Standardgestalt, sondern die Erweckung im wahren Ende und im
 letzten Kampf.
 
+### Nah- und Fernkampf
+
+Jede Gestalt hat einen Nahkampfangriff (Schlag nach vorn, im Seitenprofil) und einen
+Fernkampfangriff. Fernkampf kostet Ausdauer der Gestalt und lässt sich aufladen.
+
+| Gestalt | Fernkampf | Aufgeladen |
+|---|---|---|
+| Feuer | Feuerball, fliegt gerade, setzt in Brand | großer Feuerball, explodiert beim Aufprall |
+| Wasser | Wasserstrahl, kurzer Dauerstrahl mit Rückstoß | Flutwelle am Boden entlang |
+| Wind | Windsichel, durchdringt mehrere Gegner | Wirbelsturm, der Gegner anhebt |
+| Erde | Felsbrocken im Bogen, hoher Schaden | Felsspieße brechen vor ihr aus dem Boden |
+| Blitz | Blitzschlag, sofortiger Treffer, springt weiter | Kettenblitz über bis zu fünf Gegner |
+| Eis | Eissplitter-Fächer, verlangsamt | Eislanze, friert das Ziel ein |
+| Natur | Dornensalve, vergiftet | Samen, aus dem eine Fangranke wächst |
+| Schatten | Schattenklinge, kehrt zur Hand zurück | Schattenklon greift aus der Ferne an |
+
 ### Elementreaktionen
 
 Treffer hinterlassen einen Elementstatus. Ein zweites Element löst eine Reaktion aus –
