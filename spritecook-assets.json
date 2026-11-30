@@ -19,9 +19,7 @@
     },
     {
       "asset_id": "0afcfd6b-c175-4722-ba30-25ddebe433c3",
-      "sha12": "664ec5c13bb0",
-      "label": "Seraya fire idle (canonical, 160x288)",
-      "file": "assets/sprites/hero/seraya_fire_idle.png"
+      "label": "Seraya fire idle, superseded low-res version (160x288)"
     },
     {
       "asset_id": "2213b9fc-6947-432a-8aee-7fd5ab9b16f8",
@@ -31,9 +29,7 @@
     },
     {
       "asset_id": "5b385608-e683-4619-9b77-133f678107e1",
-      "sha12": "652f9cbdd530",
-      "label": "Seraya water idle (160x288)",
-      "file": "assets/sprites/hero/seraya_water_idle.png"
+      "label": "Seraya water idle, superseded low-res version (160x288)"
     },
     {
       "asset_id": "a0e38913-7068-478c-80f6-4ed6d3303e5a",
@@ -61,15 +57,31 @@
     },
     {
       "asset_id": "ada7094c-8792-48ac-a01b-cd0db3a00619",
-      "sha12": "7d9eca6cb7fc",
-      "label": "Seraya nature idle (160x288)",
-      "file": "assets/sprites/hero/seraya_nature_idle.png"
+      "label": "Seraya nature idle, superseded low-res version (160x288)"
     },
     {
       "asset_id": "43410f05-b5ff-4568-ae48-8b728c8baffd",
       "sha12": "e51ae772d593",
       "label": "Seraya shadow idle (584x584)",
       "file": "assets/sprites/hero/seraya_shadow_idle.png"
+    },
+    {
+      "asset_id": "8e9f4cf2-a82f-46c6-a0c5-e464ffeea1d6",
+      "sha12": "bbaad4024100",
+      "label": "Seraya fire idle (288x512)",
+      "file": "assets/sprites/hero/seraya_fire_idle.png"
+    },
+    {
+      "asset_id": "dd7e64d4-9eba-46ea-9b6b-b54e8aca24dd",
+      "sha12": "eb3c371c0838",
+      "label": "Seraya water idle (288x512)",
+      "file": "assets/sprites/hero/seraya_water_idle.png"
+    },
+    {
+      "asset_id": "e7db5eab-fb47-46ab-add0-bf5a013e2f02",
+      "sha12": "284fb2c0f559",
+      "label": "Seraya nature idle (288x512)",
+      "file": "assets/sprites/hero/seraya_nature_idle.png"
     }
   ]
 }
