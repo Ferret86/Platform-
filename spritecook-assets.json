@@ -118,16 +118,12 @@
     },
     {
       "asset_id": "e885f3bf-5b9e-4c0c-b245-592dd8e1a7bf",
-      "sha12": "339a4ddf4ae2",
-      "label": "Seraya fire attack, 12 frames of 352x640",
-      "file": "assets/sprites/hero/fire/attack_sheet.png",
+      "label": "Seraya fire attack, 12 frames of 352x640 (superseded, three-quarter view)",
       "source_asset_id": "8e9f4cf2-a82f-46c6-a0c5-e464ffeea1d6"
     },
     {
       "asset_id": "f2e0f402-3679-49a5-89bd-7801b1391805",
-      "sha12": "e8eee451de21",
-      "label": "Seraya fire jump, 12 frames of 352x640",
-      "file": "assets/sprites/hero/fire/jump_sheet.png",
+      "label": "Seraya fire jump, 12 frames of 352x640 (superseded, three-quarter view)",
       "source_asset_id": "8e9f4cf2-a82f-46c6-a0c5-e464ffeea1d6"
     },
     {
@@ -136,6 +132,26 @@
       "label": "Seraya fire run, 12 frames of 640x608",
       "file": "assets/sprites/hero/fire/run_sheet.png",
       "source_asset_id": "eb441edd-d040-4a72-8864-adf4cfef43f5"
+    },
+    {
+      "asset_id": "39e7e600-45dc-482b-9dba-05fc77a9155b",
+      "sha12": "68c0637bc108",
+      "label": "Seraya fire standing side profile (288x512, source for profile animations)",
+      "file": "assets/sprites/hero/fire/profile_source.png"
+    },
+    {
+      "asset_id": "5a97889c-0a12-47bd-b8e4-aa8d75c8ca1b",
+      "sha12": "d96c416e143c",
+      "label": "Seraya fire jump, side profile, 12 frames of 352x640",
+      "file": "assets/sprites/hero/fire/jump_sheet.png",
+      "source_asset_id": "39e7e600-45dc-482b-9dba-05fc77a9155b"
+    },
+    {
+      "asset_id": "4b1263c7-a14d-4fb3-ab34-9761de12294c",
+      "sha12": "e02e31f0d136",
+      "label": "Seraya fire attack, side profile, 12 frames of 352x640",
+      "file": "assets/sprites/hero/fire/attack_sheet.png",
+      "source_asset_id": "39e7e600-45dc-482b-9dba-05fc77a9155b"
     }
   ]
 }

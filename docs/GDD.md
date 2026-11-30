@@ -232,7 +232,9 @@ Regeln:
 
 ## 9. Grafik und Ton
 
-- Anime-Pixelart, Heldin ca. 160×288 px Basisgröße, flüssige Animationen (8–12 Bilder).
+- Anime-Pixelart, Heldin ca. 288×512 px Basisgröße, flüssige Animationen (12–16 Bilder).
+- Blickrichtung: Nur im Stehen schaut die Heldin zum Spieler (Dreiviertelansicht). Laufen,
+  Springen, Angriff und alle weiteren Aktionen sind im strengen Seitenprofil.
 - Pro Region 5–7 Parallax-Ebenen: Himmel, Ferne, Mittelgrund ×2, Spielebene, Vordergrund ×2.
 - Eigene Farbpalette je Region; die Heldin wirft je nach Gestalt farbiges Licht in die Szene.
 - Lebendige Details: Partikel, bewegte Pflanzen, Tiere im Hintergrund, Wetter.
