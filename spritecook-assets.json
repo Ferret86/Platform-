@@ -1,7 +1,33 @@
 {
   "project_id": "1c4624b6-ac31-45ec-bed7-24e7f2b57e7e",
   "assets": [
-    {"asset_id": "90d95b1c-f9a6-4d87-a966-5d490f01deba", "sha12": "9ae025da5f12", "label": "hero fire idle A (160x288)", "file": "assets/sprites/hero/fire_idle_a.png"},
-    {"asset_id": "259437c4-bb21-4a9e-8399-42f6629a4a02", "sha12": "f808bec414cd", "label": "hero fire idle B (466x466)", "file": "assets/sprites/hero/fire_idle_b.png"}
+    {
+      "asset_id": "90d95b1c-f9a6-4d87-a966-5d490f01deba",
+      "sha12": "9ae025da5f12",
+      "label": "hero fire idle A (160x288)",
+      "file": "assets/sprites/hero/fire_idle_a.png"
+    },
+    {
+      "asset_id": "259437c4-bb21-4a9e-8399-42f6629a4a02",
+      "sha12": "f808bec414cd",
+      "label": "hero fire idle B (466x466)",
+      "file": "assets/sprites/hero/fire_idle_b.png"
+    },
+    {
+      "asset_id": "6fdcba68-1bc5-42b1-b87a-164638256b1f",
+      "label": "fire elemental reference image (uploaded)"
+    },
+    {
+      "asset_id": "0afcfd6b-c175-4722-ba30-25ddebe433c3",
+      "sha12": "664ec5c13bb0",
+      "label": "hero fire idle anime A (160x288)",
+      "file": "assets/sprites/hero/fire_idle_anime_a.png"
+    },
+    {
+      "asset_id": "2213b9fc-6947-432a-8aee-7fd5ab9b16f8",
+      "sha12": "f82904220b35",
+      "label": "hero fire idle anime B (480x480)",
+      "file": "assets/sprites/hero/fire_idle_anime_b.png"
+    }
   ]
 }
