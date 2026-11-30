@@ -238,6 +238,21 @@ Regeln:
 - Lebendige Details: Partikel, bewegte Pflanzen, Tiere im Hintergrund, Wetter.
 - Musik je Region mit Ebenen, die beim Gestaltwechsel das Instrument wechseln.
 
+### Elementbewegung an der Figur
+
+Das Element jeder Gestalt verhält sich physikalisch glaubwürdig und reagiert auf ihre Bewegung:
+
+| Gestalt | Verhalten |
+|---|---|
+| Feuer | steigt immer nach oben, flackert unregelmäßig, zieht bei Bewegung nach, zerfällt in Funken |
+| Wasser | fließt nach unten, schwappt mit Verzögerung nach, löst Tropfen, die in Bögen fallen |
+| Wind | dreht in Wirbeln, hebt Haare und Stoff an, trägt Blätter und Federn auf Spiralbahnen |
+| Erde | schwer und träge: Steine schweben langsam, sacken bei Landung ab, Staub rieselt |
+| Blitz | springt ruckartig in Zacken, verzweigt sich, kurze helle Entladungen statt fließender Bewegung |
+| Eis | starr: Kristalle klirren und splittern, Frostnebel sinkt, Schneeflocken trudeln |
+| Natur | federnd: Ranken und Blätter schwingen nach, Blüten lösen sich und segeln |
+| Schatten | zieht wie Rauch in Zeitlupe nach, löst sich an den Rändern auf, sinkt zu Boden |
+
 ## 10. Umsetzung in Etappen
 
 1. **Heldin festlegen:** Feuer-Sprite auswählen, daraus die sieben anderen Gestalten ableiten.

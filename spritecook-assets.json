@@ -85,31 +85,57 @@
     },
     {
       "asset_id": "e09d13c6-81cc-4423-bf3b-6bbe64d93118",
-      "sha12": "3cfed5b430de",
-      "label": "Seraya fire idle animation, 8 frames of 352x640 in one row",
-      "file": "assets/sprites/hero/fire/idle_sheet.png",
+      "label": "Seraya fire idle animation, 8 frames of 352x640 in one row (superseded first pass)",
       "source_asset_id": "8e9f4cf2-a82f-46c6-a0c5-e464ffeea1d6"
     },
     {
       "asset_id": "a1feb673-6e72-4f42-8ff4-8d4dd5a766fd",
-      "sha12": "1f7f089cafc4",
-      "label": "Seraya fire run animation, 8 frames of 352x640 in one row",
-      "file": "assets/sprites/hero/fire/run_sheet.png",
+      "label": "Seraya fire run animation, 8 frames of 352x640 in one row (superseded first pass)",
       "source_asset_id": "8e9f4cf2-a82f-46c6-a0c5-e464ffeea1d6"
     },
     {
       "asset_id": "49343b87-d4fb-4e5c-903c-0546c127c6df",
-      "sha12": "1ac08ee4f0ea",
-      "label": "Seraya fire jump animation, 8 frames of 352x640 in one row",
-      "file": "assets/sprites/hero/fire/jump_sheet.png",
+      "label": "Seraya fire jump animation, 8 frames of 352x640 in one row (superseded first pass)",
       "source_asset_id": "8e9f4cf2-a82f-46c6-a0c5-e464ffeea1d6"
     },
     {
       "asset_id": "d2c6ba15-f8d7-4ef5-b8ee-d468a3dab270",
-      "sha12": "97506608705f",
-      "label": "Seraya fire attack animation, 8 frames of 352x640 in one row",
+      "label": "Seraya fire attack animation, 8 frames of 352x640 in one row (superseded first pass)",
+      "source_asset_id": "8e9f4cf2-a82f-46c6-a0c5-e464ffeea1d6"
+    },
+    {
+      "asset_id": "eb441edd-d040-4a72-8864-adf4cfef43f5",
+      "sha12": "c042d602d755",
+      "label": "Seraya fire run pose, side profile (source for run cycle)",
+      "file": "assets/sprites/hero/fire/run_pose_source.png"
+    },
+    {
+      "asset_id": "f1518492-1d74-49a5-9cae-3b04ed368fa2",
+      "sha12": "d06b0b06053b",
+      "label": "Seraya fire idle, 16 frames of 352x640",
+      "file": "assets/sprites/hero/fire/idle_sheet.png",
+      "source_asset_id": "8e9f4cf2-a82f-46c6-a0c5-e464ffeea1d6"
+    },
+    {
+      "asset_id": "e885f3bf-5b9e-4c0c-b245-592dd8e1a7bf",
+      "sha12": "339a4ddf4ae2",
+      "label": "Seraya fire attack, 12 frames of 352x640",
       "file": "assets/sprites/hero/fire/attack_sheet.png",
       "source_asset_id": "8e9f4cf2-a82f-46c6-a0c5-e464ffeea1d6"
+    },
+    {
+      "asset_id": "f2e0f402-3679-49a5-89bd-7801b1391805",
+      "sha12": "e8eee451de21",
+      "label": "Seraya fire jump, 12 frames of 352x640",
+      "file": "assets/sprites/hero/fire/jump_sheet.png",
+      "source_asset_id": "8e9f4cf2-a82f-46c6-a0c5-e464ffeea1d6"
+    },
+    {
+      "asset_id": "22c64827-6275-4714-aabe-292ef763b52b",
+      "sha12": "d24a8104c789",
+      "label": "Seraya fire run, 12 frames of 640x608",
+      "file": "assets/sprites/hero/fire/run_sheet.png",
+      "source_asset_id": "eb441edd-d040-4a72-8864-adf4cfef43f5"
     }
   ]
 }
