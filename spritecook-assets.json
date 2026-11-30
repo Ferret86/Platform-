@@ -20,14 +20,56 @@
     {
       "asset_id": "0afcfd6b-c175-4722-ba30-25ddebe433c3",
       "sha12": "664ec5c13bb0",
-      "label": "hero fire idle anime A (160x288)",
-      "file": "assets/sprites/hero/fire_idle_anime_a.png"
+      "label": "Seraya fire idle (canonical, 160x288)",
+      "file": "assets/sprites/hero/seraya_fire_idle.png"
     },
     {
       "asset_id": "2213b9fc-6947-432a-8aee-7fd5ab9b16f8",
       "sha12": "f82904220b35",
       "label": "hero fire idle anime B (480x480)",
       "file": "assets/sprites/hero/fire_idle_anime_b.png"
+    },
+    {
+      "asset_id": "5b385608-e683-4619-9b77-133f678107e1",
+      "sha12": "652f9cbdd530",
+      "label": "Seraya water idle (160x288)",
+      "file": "assets/sprites/hero/seraya_water_idle.png"
+    },
+    {
+      "asset_id": "a0e38913-7068-478c-80f6-4ed6d3303e5a",
+      "sha12": "5ff7d9b2e6f0",
+      "label": "Seraya wind idle (560x560)",
+      "file": "assets/sprites/hero/seraya_wind_idle.png"
+    },
+    {
+      "asset_id": "f105fbe2-ff2e-4189-94d2-675b1b66d469",
+      "sha12": "68524a163091",
+      "label": "Seraya earth idle (472x472)",
+      "file": "assets/sprites/hero/seraya_earth_idle.png"
+    },
+    {
+      "asset_id": "a984d8d5-e3c9-4ecd-9fb9-3878fb6a824d",
+      "sha12": "3193dc9ba4bd",
+      "label": "Seraya lightning idle (566x566)",
+      "file": "assets/sprites/hero/seraya_lightning_idle.png"
+    },
+    {
+      "asset_id": "7805b948-be79-4139-b208-2a2b203388a6",
+      "sha12": "06e91723fd67",
+      "label": "Seraya ice idle (484x484)",
+      "file": "assets/sprites/hero/seraya_ice_idle.png"
+    },
+    {
+      "asset_id": "ada7094c-8792-48ac-a01b-cd0db3a00619",
+      "sha12": "7d9eca6cb7fc",
+      "label": "Seraya nature idle (160x288)",
+      "file": "assets/sprites/hero/seraya_nature_idle.png"
+    },
+    {
+      "asset_id": "43410f05-b5ff-4568-ae48-8b728c8baffd",
+      "sha12": "e51ae772d593",
+      "label": "Seraya shadow idle (584x584)",
+      "file": "assets/sprites/hero/seraya_shadow_idle.png"
     }
   ]
 }
