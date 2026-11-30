@@ -1,0 +1,7 @@
+{
+  "project_id": "1c4624b6-ac31-45ec-bed7-24e7f2b57e7e",
+  "assets": [
+    {"asset_id": "90d95b1c-f9a6-4d87-a966-5d490f01deba", "sha12": "9ae025da5f12", "label": "hero fire idle A (160x288)", "file": "assets/sprites/hero/fire_idle_a.png"},
+    {"asset_id": "259437c4-bb21-4a9e-8399-42f6629a4a02", "sha12": "f808bec414cd", "label": "hero fire idle B (466x466)", "file": "assets/sprites/hero/fire_idle_b.png"}
+  ]
+}
