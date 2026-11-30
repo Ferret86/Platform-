@@ -35,6 +35,54 @@ Vesper hat recht – nur ihr Weg, die Kraft selbst zu behalten, führt in diesel
 - *Wahres Ende* (alle Geister-Erinnerungen gefunden, Vesper verschont): Die beiden Gefäße
   teilen sich die Last. Seraya erwacht als Lichtgestalt, Vesper als ihr Gegenpol.
 
+### Dramaturgie – Akte und Wendepunkte
+
+Jede Region beantwortet eine Frage und stellt die nächste. Kein Abschnitt endet ohne neuen
+Antrieb, und jeder Urgeist gibt nach dem Kampf eine Erinnerung preis, die das Bild des
+Rituals Stück für Stück umdreht.
+
+**Akt 1 – Erwachen (Regionen 1–2, ca. 2 Std.)**
+- *Aschenhain:* Seraya erwacht, Ignis führt sie. Ziel klar und einfach: „Finde die anderen,
+  dann wird die Welt heil." Am Ende sieht sie Vesper zum ersten Mal – nur als Gestalt, die
+  einen Geistersplitter vor ihr wegnimmt.
+- *Versunkene Gärten:* Thalassas Erinnerung zeigt Seraya als Kind im Orden, glücklich.
+  Erste Unstimmigkeit: Thalassa fürchtet sich vor ihr.
+- **Haken:** Warum hat ein Urgeist Angst vor dem Gefäß?
+
+**Akt 2 – Zweifel (Regionen 3–5, ca. 3–4 Std.)**
+- *Himmelsklippen:* Vesper stellt Seraya, kämpft nicht, warnt nur: „Frag deinen Funken,
+  was aus den Geistern wird." Ignis weicht aus.
+- *Wurzelgrund:* Überlebende des Ordens bitten Seraya um Hilfe. Gaions Erinnerung zeigt
+  das erste Ritual vor Jahrhunderten – und dass danach die Leere erschien.
+- *Sturmwerk:* In der Ordensmaschinerie findet Seraya die Aufzeichnungen. **Wendepunkt:**
+  Das Ritual löscht die Geister aus, der Orden wusste es, und Ignis wusste es auch. Er
+  hat geschwiegen, weil er die Auslöschung der Leere vorzieht.
+- **Haken:** Seraya trägt bereits fünf Geister. Aufhören rettet sie nicht, Weitermachen
+  tötet sie. Und Vesper sammelt schneller.
+
+**Akt 3 – Entscheidung (Regionen 6–8, ca. 3–4 Std.)**
+- *Glasfrost:* Seraya und Ignis sind zerstritten, die Feuergestalt ist geschwächt
+  (spielmechanisch spürbar), bis sie sich im Kampf gegen Nivalis wieder vertrauen.
+- *Wuchertal:* Sylvara zeigt einen dritten Weg: Die Geister lassen sich teilen statt
+  bündeln – aber dafür braucht es zwei Gefäße.
+- *Dämmerschlund:* Vespers Geschichte. Sie wurde verstoßen, weil sie sich weigerte. Duell,
+  das Seraya gewinnt und in dem sie entscheidet, ob sie Vesper den Schatten entreißt.
+- **Haken:** Der Orden nutzt den Moment und beginnt das Ritual ohne die beiden.
+
+**Akt 4 – Das Gefäß (Endgebiet, ca. 1–2 Std.)**
+- Die Regionen brechen ineinander, die Leere tritt offen auf. Vesper kämpft je nach
+  Entscheidung gegen oder neben Seraya. Die Enden folgen aus dem, was die Spielerin über
+  das Spiel hinweg getan hat, nicht aus einer Auswahl im letzten Raum.
+
+**Regeln gegen Leerlauf**
+- Jede Region dauert 60–80 Minuten und bringt nach spätestens 20 Minuten etwas Neues:
+  Fähigkeit, Gegnertyp, Zwischenboss oder Story-Moment.
+- Story wird im Spiel erzählt (Ignis kommentiert, Erinnerungen sind kurz spielbar),
+  keine langen Textwände, Szenen maximal 60–90 Sekunden.
+- Rückwege sind nie leer: Neue Gestalten öffnen Abkürzungen und alte Gebiete verändern
+  sich nach Story-Ereignissen (z. B. taut der Aschenhain nach Akt 2 wieder auf).
+- Hauptweg ca. 9–12 Stunden, mit allen Geheimnissen und Prüfungen 15+.
+
 ## 3. Die acht Gestalten
 
 | Gestalt | Erhalt | Bewegung | Kampf | Welt |
@@ -76,8 +124,8 @@ das belohnt den Gestaltwechsel mitten in der Kombo.
 ## 4. Spielstruktur
 
 Zusammenhängende Welt mit acht Regionen um einen zentralen Knoten (Ordensruine als Hub).
-Reihenfolge anfangs geführt, ab Region 4 offen. Geschätzte Spielzeit 12–15 Stunden,
-vollständig 20+.
+Reihenfolge folgt der Story (siehe Dramaturgie); innerhalb der Akte gibt es optionale
+Wege und Rückkehr in alte Gebiete. Hauptweg ca. 9–12 Stunden, vollständig 15+.
 
 | # | Region | Element | Stimmung |
 |---|---|---|---|
@@ -150,15 +198,37 @@ Fähigkeit. Die dritte Phase verlangt immer eine zuvor erworbene Gestalt.
 | 9 | **Vesper, das zweite Gefäß** | wechselt alle acht Gestalten, kontert Wiederholungen |
 | 9 | **Die Leere** (Endboss) | nimmt der Spielerin Phase für Phase Gestalten weg; im wahren Ende Erweckung zur Lichtgestalt |
 
-## 8. Fortschritt
+## 8. Fortschritt und Upgrade-Menü
 
-- **Gestalten** sind der Hauptfortschritt und öffnen neue Wege.
-- **Geistersplitter** (von Gegnern, in Verstecken) schalten pro Gestalt einen kleinen
-  Fähigkeitenbaum frei: je 6–8 Knoten, darunter ein Resonanzschlag.
-- **Relikte** (max. 3 gleichzeitig) verändern Regeln, z. B. „Wechsel heilt leicht" oder
-  „Reaktionen springen auf nahe Gegner über".
-- Kein Levelsystem, keine Ausrüstungswerte – Können und Kombinationen zählen.
-- Speichern an Geisterquellen, dort auch Schnellreise.
+Das Upgrade-Menü („Seelenspiegel") öffnet sich an Geisterquellen, die auch Speicherpunkt
+und Schnellreise sind. Es hat vier Reiter:
+
+**1. Gestalten** – ein Fähigkeitenbaum pro Element, drei Äste:
+- *Kampf:* neue Angriffe und Kombo-Verlängerungen (z. B. Feuer: Aufwärtshieb, Luft-Dash-Schlag).
+- *Bewegung:* Ausbau der Fortbewegung (z. B. Wind: dritter Sprung, längeres Gleiten).
+- *Resonanz:* stärkere Reaktionen und der Resonanzschlag beim Gestaltwechsel.
+
+Jeder Baum hat ca. 10 Knoten. Neue Fähigkeiten kosten **Geistersplitter** (von Gegnern und
+aus Verstecken). Jede Fähigkeit lässt sich in drei Stufen steigern; die Steigerung kostet
+**Elementessenz** der jeweiligen Region, die es vor allem von Zwischenbossen, Prüfungskammern
+und seltenen Gegnern gibt.
+
+**2. Gefäß** – allgemeine Werte, die für alle Gestalten gelten: Lebensenergie, Ausdauer,
+Anzahl der Heilladungen, Wechselgeschwindigkeit, dritter Schnellwechsel-Platz. Bezahlt wird
+mit **Gefäßscherben**, die versteckt in der Welt liegen (Erkundung wird direkt belohnt).
+
+**3. Relikte** – maximal drei gleichzeitig, verändern Regeln statt Zahlen, z. B.
+„Gestaltwechsel heilt leicht" oder „Reaktionen springen auf nahe Gegner über". Relikte
+lassen sich zweimal aufwerten.
+
+**4. Erinnerungen** – gefundene Geister-Erinnerungen zum Nachlesen, Gegner-Bestiarium mit
+Schwächen, Fortschritt zum wahren Ende.
+
+Regeln:
+- Schlüsselfähigkeiten für den Weg (Dash, Doppelsprung, Haken …) kommen immer mit der
+  Gestalt selbst, nie aus dem Menü – niemand kann sich aussperren.
+- Punkte lassen sich an jeder Quelle kostenlos zurücksetzen, Experimentieren ist erwünscht.
+- Kein Erfahrungslevel: Stärke kommt aus Entscheidungen im Baum, Erkundung und Können.
 
 ## 9. Grafik und Ton
 
