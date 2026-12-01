@@ -161,6 +161,43 @@
       "label": "Seraya fire melee attack, forward strike, side profile, 12 frames of 640x512",
       "file": "assets/sprites/hero/fire/attack_sheet.png",
       "source_asset_id": "cfedaa6b-a0e3-4b41-aa90-82e4c269c564"
+    },
+    {
+      "asset_id": "9b6d14d8-bbd0-4ff1-94db-c92af87176cb",
+      "sha12": "27c4d48be549",
+      "label": "Seraya fire wall-climb pose (288x512)",
+      "file": "assets/sprites/hero/fire/climb_pose_source.png"
+    },
+    {
+      "asset_id": "acc5a01e-fdb6-4abe-99b4-968130aa3a62",
+      "sha12": "ee50b5282ac7",
+      "label": "Seraya fire ledge-hang pose (288x512)",
+      "file": "assets/sprites/hero/fire/hang_pose_source.png"
+    },
+    {
+      "asset_id": "9f258cb3-881b-4d22-966b-aea23c33de1c",
+      "label": "Seraya fire ledge-hang pose on tall 608x816 canvas (source for pull-up)"
+    },
+    {
+      "asset_id": "6305ecc8-d8ac-44ee-9c6d-ff5a33addd71",
+      "sha12": "f1d1120a6be1",
+      "label": "Seraya fire ranged attack (fireball), 12 frames of 640x512",
+      "file": "assets/sprites/hero/fire/ranged_sheet.png",
+      "source_asset_id": "cfedaa6b-a0e3-4b41-aa90-82e4c269c564"
+    },
+    {
+      "asset_id": "f1e4d514-59b1-4369-8cc8-8a8376710806",
+      "sha12": "74ea992634c7",
+      "label": "Seraya fire wall climb loop, 12 frames of 352x640",
+      "file": "assets/sprites/hero/fire/climb_sheet.png",
+      "source_asset_id": "9b6d14d8-bbd0-4ff1-94db-c92af87176cb"
+    },
+    {
+      "asset_id": "e9ed4aa2-e48e-44ff-adda-cd2b55e1dfa5",
+      "sha12": "baeb35d90cd7",
+      "label": "Seraya fire ledge hang and pull-up, 16 frames of 480x640",
+      "file": "assets/sprites/hero/fire/ledge_sheet.png",
+      "source_asset_id": "9f258cb3-881b-4d22-966b-aea23c33de1c"
     }
   ]
 }
