@@ -198,6 +198,27 @@
       "label": "Seraya fire ledge hang and pull-up, 16 frames of 480x640",
       "file": "assets/sprites/hero/fire/ledge_sheet.png",
       "source_asset_id": "9f258cb3-881b-4d22-966b-aea23c33de1c"
+    },
+    {
+      "asset_id": "46f8944b-c168-4539-86c2-6bbc1a0369ec",
+      "sha12": "deac2b93b6fc",
+      "label": "Seraya fire turn from idle three-quarter view to side profile, 8 frames of 352x640",
+      "file": "assets/sprites/hero/fire/turn_sheet.png",
+      "source_asset_id": "8e9f4cf2-a82f-46c6-a0c5-e464ffeea1d6"
+    },
+    {
+      "asset_id": "731e0c81-bc00-41fc-873b-24011351a123",
+      "sha12": "bee528b7de48",
+      "label": "Seraya fire run start, 8 frames of 640x512",
+      "file": "assets/sprites/hero/fire/runstart_sheet.png",
+      "source_asset_id": "cfedaa6b-a0e3-4b41-aa90-82e4c269c564"
+    },
+    {
+      "asset_id": "fb8f8323-1ec8-4a8d-bc7e-b7eeca1e7b0d",
+      "sha12": "469336e07cfe",
+      "label": "Seraya fire run stop, 8 frames of 640x608",
+      "file": "assets/sprites/hero/fire/runstop_sheet.png",
+      "source_asset_id": "eb441edd-d040-4a72-8864-adf4cfef43f5"
     }
   ]
 }

@@ -9,12 +9,15 @@ STAND = 300  # standing height in output pixels (2x the 150px game size)
 # name: frame w, frame h, frame count, standing height measured in source px
 SPEC = {
     'idle':   (352, 640, 16, 611),
-    'run':    (640, 608, 12, 650),
+    'run':    (640, 608, 12, 606),
     'jump':   (352, 640, 12, 618),
     'attack': (640, 512, 12, 454),
     'ranged': (640, 512, 12, 455),
     'climb':  (352, 640, 12, 600),
     'ledge':  (480, 640, 16, 372),
+    'turn':     (352, 640, 8, 611),
+    'runstart': (640, 512, 8, 454),
+    'runstop':  (640, 608, 8, 606),
 }
 meta = {}
 for name, (fw, fh, n, stand) in SPEC.items():
